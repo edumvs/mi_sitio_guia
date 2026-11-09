@@ -1,0 +1,16 @@
+Apellidos y nombres: [Tus nombres y apellidos]
+Curso: Programación Web · Semana 4
+
+1. Clasificación de las tres propuestas del asesor:
+- Poner un contador falso de "¡Solo quedan 2!": Es ENGAÑOSA, porque manipula la decisión del cliente generando una falsa urgencia mediante datos falsos. Alternativa honesta: Mostrar el inventario real disponible en tiempo real.
+- Sumar una gaseosa a cada pedido sin preguntar: Es ENGAÑOSA y corresponde a un patrón oscuro (dark pattern) de preselección. Alternativa honesta: Incluir una sección separada de sugerencias opcionales donde el cliente elija explícitamente si desea agregarla haciendo clic.
+- Subir el precio al llegar al pago: Es TOTALMENTE ENGAÑOSA y afecta la transparencia del comercio. Alternativa honesta: Reflejar de forma transparente los precios exactos, subtotales y costos finales desde el inicio en el resumen de la canasta.
+
+2. ¿En qué se diferencia tu «sugerencia honesta» del reto de la gaseosa que el asesor quería sumar sin preguntar?
+La sugerencia honesta respeta plenamente la autonomía del usuario: la adición de cualquier producto adicional requiere una acción consciente y voluntaria (un clic explícito del cliente), mientras que la propuesta del asesor vulneraba su consentimiento añadiendo costos ocultos a sus espaldas.
+
+3. ¿Por qué usamos textContent y no innerHTML para escribir los productos del pedido?
+Utilizamos textContent porque inserta estrictamente texto plano de forma segura. En cambio, innerHTML interpreta cadenas como código HTML, lo cual expondría el sitio a vulnerabilidades graves de seguridad como ataques de tipo XSS (Cross-Site Scripting) si un usuario inyectara etiquetas maliciosas.
+
+4. Describe un patrón oscuro que hayas visto en una tienda en línea real y cómo lo rediseñarías.
+Un patrón oscuro frecuente ocurre en plataformas de viajes o aerolíneas que preseleccionan seguros de viaje costosos al momento de pagar, esperando que el usuario no se dé cuenta. Rediseño: Eliminar la selección por defecto y requerir que el usuario marque activamente una casilla o un botón solo si desea contratar el servicio de manera consciente.

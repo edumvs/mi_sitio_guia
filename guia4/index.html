@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía 4 - Manipulación del DOM y Eventos | Panadería Santa Rosa</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+    <!-- Script de la Guía 4 con defer !-->
+    <script src="js/pedido.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <p><a href="../index.html">← Volver al Menú Principal</a></p>
+        <p><strong>Panadería Santa Rosa</strong></p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Guía 4</a></li>
+                <li><a href="../index.html">Menú Principal</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Pan caliente desde 1987</h1>
+        <p>Somos una panadería familiar. Horneamos cada madrugada con recetas de tres generaciones.</p>
+
+        <!-- Catálogo con atributos data!-->
+        <section class="catalogo">
+            <h2>Nuestros productos</h2>
+
+            <article class="producto" data-nombre="Pan de yema" data-precio="0.50">
+                <img src="../img/pan-yema.jpg" alt="Canasta de panes de yema dorados recién horneados" width="200">
+                <h3>Pan de yema</h3>
+                <p><span class="precio">S/ 0.50</span> la unidad</p>
+                <button type="button" class="btn-anadir">Añadir</button>
+            </article>
+
+            <article class="producto" data-nombre="Torta de chocolate" data-precio="45.00">
+                <img src="../img/tortas.jpg" alt="Torta de chocolate decorada" width="200">
+                <h3>Torta de chocolate</h3>
+                <p><span class="precio">S/ 45.00</span> entera</p>
+                <button type="button" class="btn-anadir">Añadir</button>
+            </article>
+        </section>
+
+        <!-- Sección Mi pedido!-->
+        <section id="mi-pedido" aria-labelledby="titulo-pedido">
+            <h2 id="titulo-pedido" tabindex="-1">Mi pedido</h2>
+            <p id="pedido-vacio">Tu pedido está vacío. Añade productos del catálogo.</p>
+            <ul id="lista-pedido"></ul>
+            <p class="total">Total: <strong id="total">S/ 0.00</strong></p>
+
+            <!-- Botón de vaciar pedido con confirmación!-->
+            <button type="button" id="btn-vaciar" style="margin-bottom: 1rem; display:none;">Vaciar pedido</button>
+
+            <!-- Región role="status" para accesibilidad de lectores de pantalla -->
+            <p id="aviso" class="solo-lector" role="status"></p>
+        </section>
+    </main>
+
+    <footer id="contacto">
+        <h2>Visítanos</h2>
+        <address>
+            Av. Los Panaderos 123, Lima<br>
+            Celular: <a href="tel:+51900000000">900 000 000</a>
+        </address>
+        <p>Lunes a sábado de 6:00 a 21:00 · Domingos de 6:00 a 13:00</p>
+    </footer>
+</body>
+
+</html>

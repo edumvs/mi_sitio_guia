@@ -1,457 +1,336 @@
-<<<<<<< HEAD
 /* ===== 1. Base ===== */
-*, *::before, *::after {
-  box-sizing: border-box;
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
 }
 
 :root {
-  --cafe: #5C3A00;       
-  --amarillo: #FDB913;   
-  --crema: #FFF8E7;     
-  --texto: #2B2118;
+    --cafe: #5C3A00;
+    --amarillo: #FDB913;
+    --crema: #FFF8E7;
+    --texto: #2B2118;
 }
 
 body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 1rem;
-  line-height: 1.5;
-  color: var(--texto);
-  background: var(--crema);
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--texto);
+    background: var(--crema);
 }
 
 img {
-  max-width: 100%;
-  height: auto;
-  display: block;
+    max-width: 100%;
+    height: auto;
+    display: block;
 }
 
-main, footer {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 1rem;
+main,
+footer {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1rem;
 }
+
 
 /* ===== 2. Tipografía y Tarjeta Menú ===== */
-h1, h2, h3 {
-  color: var(--cafe);
-  line-height: 1.2;
+
+h1,
+h2,
+h3 {
+    color: var(--cafe);
+    line-height: 1.2;
 }
 
-h1 { font-size: 2rem; }
-h2 { font-size: 1.5rem; }
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
 
 .card {
-  background: white;
-  padding: 20px;
-  border-radius: 8px;
-  margin-bottom: 20px;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 .btn {
-  display: inline-block;
-  background-color: var(--cafe);
-  color: var(--crema);
-  padding: 10px 15px;
-  text-decoration: none;
-  border-radius: 5px;
-  font-weight: bold;
-  margin-top: 10px;
+    display: inline-block;
+    background-color: var(--cafe);
+    color: var(--crema);
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 10px;
 }
 
 .precio {
-  display: inline-block;
-  background: var(--amarillo);
-  color: #161616;
-  font-weight: bold;
-  padding: 0.15rem 0.5rem;
-  border-radius: 4px;
+    display: inline-block;
+    background: var(--amarillo);
+    color: #161616;
+    font-weight: bold;
+    padding: 0.15rem 0.5rem;
+    border-radius: 4px;
 }
 
+
 /* ===== 3. Encabezado y menú ===== */
+
 header {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.5rem 1rem;
-  padding: 0.75rem 1rem;
-  background: var(--cafe);
-  color: var(--crema);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem 1rem;
+    padding: 0.75rem 1rem;
+    background: var(--cafe);
+    color: var(--crema);
 }
 
 header p {
-  margin: 0;
-  font-size: 1.25rem;
+    margin: 0;
+    font-size: 1.25rem;
 }
 
 nav ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  list-style: none;
-  margin: 0;
-  padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
 nav a {
-  display: inline-block;
-  padding: 0.5rem 0.75rem;
-  color: var(--crema);
-  text-decoration: none;
-  border: 2px solid var(--crema);
-  border-radius: 999px;
-  transition: background 0.3s, color 0.3s;
+    display: inline-block;
+    padding: 0.5rem 0.75rem;
+    color: var(--crema);
+    text-decoration: none;
+    border: 2px solid var(--crema);
+    border-radius: 999px;
+    transition: background 0.3s, color 0.3s;
 }
 
 nav a:hover {
-  background: var(--amarillo);
-  color: #161616;
+    background: var(--amarillo);
+    color: #161616;
 }
 
+
 /* ===== 4. Catálogo y Tarjetas ===== */
+
 .catalogo {
-  display: grid;
-  gap: 1rem;
+    display: grid;
+    gap: 1rem;
 }
 
 .producto {
-  background: #FFFFFF;
-  border: 2px solid #E3DECF;
-  border-radius: 12px;
-  padding: 1rem;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: #FFFFFF;
+    border: 2px solid #E3DECF;
+    border-radius: 12px;
+    padding: 1rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .producto:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 6px 12px rgba(92, 58, 0, 0.15);
+    transform: translateY(-4px);
+    box-shadow: 0 6px 12px rgba(92, 58, 0, 0.15);
 }
 
 .producto img {
-  border-radius: 8px;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
+    border-radius: 8px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
 }
 
 .producto.agotado {
-  opacity: 0.75;
-  border-style: dashed;
-  background: #F5F1E9;
+    opacity: 0.75;
+    border-style: dashed;
+    background: #F5F1E9;
 }
 
+
 /* ===== 5. Responsividad (mobile first) ===== */
+
 @media (min-width: 600px) {
-  .catalogo {
-    grid-template-columns: repeat(2, 1fr);
-  }
+    .catalogo {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 @media (min-width: 1000px) {
-  .catalogo {
-    grid-template-columns: repeat(4, 1fr);
-  }
-  h1 {
-    font-size: 2.5rem;
-  }
-  .form-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
-  }
+    .catalogo {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    h1 {
+        font-size: 2.5rem;
+    }
+    .form-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
 }
 
+
 /* ===== 6. Accesibilidad y Formulario ===== */
+
 a:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible,
 button:focus-visible {
-  outline: 3px solid #161616;
-  outline-offset: 2px;
+    outline: 3px solid #161616;
+    outline-offset: 2px;
 }
 
 header a:focus-visible {
-  outline-color: var(--amarillo);
+    outline-color: var(--amarillo);
 }
 
 form {
-  display: grid;
-  gap: 0.75rem;
-  max-width: 40rem;
-}
-
-fieldset {
-  display: grid;
-  gap: 0.5rem;
-  border: 2px solid #E3DECF;
-  border-radius: 8px;
-  padding: 1rem;
-}
-
-label {
-  font-weight: bold;
-}
-
-input, select, textarea, button {
-  font: inherit;
-  width: 100%;
-  padding: 0.6rem;
-  border: 2px solid var(--cafe);
-  border-radius: 6px;
-}
-
-input[type="checkbox"] {
-  width: auto;
-}
-
-button {
-  min-height: 44px;
-  background: var(--cafe);
-  color: var(--crema);
-  font-weight: bold;
-  cursor: pointer;
-  border: none;
-  border-radius: 6px;
-}
-
-button:hover {
-  background: #422900;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  * {
-    transition: none !important;
-    animation: none !important;
-  }
-}
-=======
-/* ===== 1. Base ===== */
-*, *::before, *::after {
-  box-sizing: border-box;
-}
-
-:root {
-  --cafe: #5C3A00;       
-  --amarillo: #FDB913;   
-  --crema: #FFF8E7;     
-  --texto: #2B2118;
-}
-
-body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 1rem;
-  line-height: 1.5;
-  color: var(--texto);
-  background: var(--crema);
-}
-
-img {
-  max-width: 100%;
-  height: auto;
-  display: block;
-}
-
-main, footer {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 1rem;
-}
-
-/* ===== 2. Tipografía y Tarjeta Menú ===== */
-h1, h2, h3 {
-  color: var(--cafe);
-  line-height: 1.2;
-}
-
-h1 { font-size: 2rem; }
-h2 { font-size: 1.5rem; }
-
-.card {
-  background: white;
-  padding: 20px;
-  border-radius: 8px;
-  margin-bottom: 20px;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-}
-
-.btn {
-  display: inline-block;
-  background-color: var(--cafe);
-  color: var(--crema);
-  padding: 10px 15px;
-  text-decoration: none;
-  border-radius: 5px;
-  font-weight: bold;
-  margin-top: 10px;
-}
-
-.precio {
-  display: inline-block;
-  background: var(--amarillo);
-  color: #161616;
-  font-weight: bold;
-  padding: 0.15rem 0.5rem;
-  border-radius: 4px;
-}
-
-/* ===== 3. Encabezado y menú ===== */
-header {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.5rem 1rem;
-  padding: 0.75rem 1rem;
-  background: var(--cafe);
-  color: var(--crema);
-}
-
-header p {
-  margin: 0;
-  font-size: 1.25rem;
-}
-
-nav ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-nav a {
-  display: inline-block;
-  padding: 0.5rem 0.75rem;
-  color: var(--crema);
-  text-decoration: none;
-  border: 2px solid var(--crema);
-  border-radius: 999px;
-  transition: background 0.3s, color 0.3s;
-}
-
-nav a:hover {
-  background: var(--amarillo);
-  color: #161616;
-}
-
-/* ===== 4. Catálogo y Tarjetas ===== */
-.catalogo {
-  display: grid;
-  gap: 1rem;
-}
-
-.producto {
-  background: #FFFFFF;
-  border: 2px solid #E3DECF;
-  border-radius: 12px;
-  padding: 1rem;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.producto:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 6px 12px rgba(92, 58, 0, 0.15);
-}
-
-.producto img {
-  border-radius: 8px;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-}
-
-.producto.agotado {
-  opacity: 0.75;
-  border-style: dashed;
-  background: #F5F1E9;
-}
-
-/* ===== 5. Responsividad (mobile first) ===== */
-@media (min-width: 600px) {
-  .catalogo {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (min-width: 1000px) {
-  .catalogo {
-    grid-template-columns: repeat(4, 1fr);
-  }
-  h1 {
-    font-size: 2.5rem;
-  }
-  .form-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
-  }
-}
-
-/* ===== 6. Accesibilidad y Formulario ===== */
-a:focus-visible,
-input:focus-visible,
-select:focus-visible,
-textarea:focus-visible,
-button:focus-visible {
-  outline: 3px solid #161616;
-  outline-offset: 2px;
-}
-
-header a:focus-visible {
-  outline-color: var(--amarillo);
-}
-
-form {
-  display: grid;
-  gap: 0.75rem;
-  max-width: 40rem;
+    gap: 0.75rem;
+    max-width: 40rem;
 }
 
 fieldset {
-  display: grid;
-  gap: 0.5rem;
-  border: 2px solid #E3DECF;
-  border-radius: 8px;
-  padding: 1rem;
+    display: grid;
+    gap: 0.5rem;
+    border: 2px solid #E3DECF;
+    border-radius: 8px;
+    padding: 1rem;
 }
 
 label {
-  font-weight: bold;
+    font-weight: bold;
 }
 
-input, select, textarea, button {
-  font: inherit;
-  width: 100%;
-  padding: 0.6rem;
-  border: 2px solid var(--cafe);
-  border-radius: 6px;
+input,
+select,
+textarea,
+button {
+    font: inherit;
+    width: 100%;
+    padding: 0.6rem;
+    border: 2px solid var(--cafe);
+    border-radius: 6px;
 }
 
 input[type="checkbox"] {
-  width: auto;
+    width: auto;
 }
 
 button {
-  min-height: 44px;
-  background: var(--cafe);
-  color: var(--crema);
-  font-weight: bold;
-  cursor: pointer;
-  border: none;
-  border-radius: 6px;
+    min-height: 44px;
+    background: var(--cafe);
+    color: var(--crema);
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
 }
 
 button:hover {
-  background: #422900;
+    background: #422900;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  * {
-    transition: none !important;
-    animation: none !important;
-  }
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
 }
->>>>>>> c7d3984dad3fa91a4741980bbe4d9f9c91db5f3d
+
+
+/* ==========================================
+   8. MI PEDIDO (SEMANA 4 - GUÍA 4)
+   ========================================== */
+
+#mi-pedido {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background: #FFFFFF;
+    border: 2px solid #E3DECF;
+    border-radius: 12px;
+}
+
+#lista-pedido {
+    list-style: none;
+    margin: 0 0 1rem 0;
+    padding: 0;
+    display: grid;
+    gap: 0.75rem;
+}
+
+#lista-pedido li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #E3DECF;
+}
+
+.btn-quitar,
+.btn-sumar,
+.btn-restar {
+    width: auto;
+    padding: 0.25rem 0.6rem;
+    background: #FFFFFF;
+    color: var(--cafe);
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    min-height: auto;
+    /* Para que los botones + y - no sean gigantes */
+}
+
+.btn-quitar:hover,
+.btn-sumar:hover,
+.btn-restar:hover {
+    background-color: #f1f1f1;
+}
+
+.total {
+    font-size: 1.25rem;
+    margin-top: 1rem;
+}
+
+#titulo-pedido:focus {
+    outline: 3px solid #161616;
+    outline-offset: 2px;
+}
+
+#btn-vaciar {
+    background-color: #c62828;
+    color: #FFFFFF;
+    margin-top: 0.5rem;
+    width: auto;
+    padding: 0.5rem 1rem;
+}
+
+#btn-vaciar:hover {
+    background-color: #b71c1c;
+}
+
+
+/* Visible solo para lectores de pantalla (Accesibilidad) */
+
+.solo-lector {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
