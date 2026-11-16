@@ -85,17 +85,19 @@
           </article>
         </div>
 
-        <!-- Producto 3: Chancay -->
+<!-- Producto 3: Chancay (Agotado) -->
         <div class="col">
-          <article class="producto card h-100" data-nombre="Chancay" data-precio="0.60">
+          <article class="producto card h-100 opacity-75" data-nombre="Chancay" data-precio="0.60" data-agotado="true">
             <img src="img/pan-yema.jpg" class="card-img-top" alt="Pan chancay dulce">
             <div class="card-body">
               <h3 class="card-title h5">Chancay</h3>
               <p class="card-text"><span class="precio">S/ 0.60</span> la unidad</p>
-              <p class="estado text-danger fw-bold small">Estado: Agotado</p>
+              <p class="estado text-danger fw-bold small mb-0">Estado: Agotado</p>
             </div>
             <div class="card-footer bg-transparent border-0">
-              <button type="button" class="btn btn-marca w-100 btn-anadir">Añadir</button>
+              <button type="button" class="btn btn-secondary w-100 btn-anadir" disabled aria-disabled="true">
+                Agotado
+              </button>
             </div>
           </article>
         </div>
