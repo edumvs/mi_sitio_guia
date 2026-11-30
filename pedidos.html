@@ -1,85 +1,138 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Realizar Pedido | Panadería Santa Rosa</title>
-  <!-- 1. Bootstrap CSS -->
-  <link rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
-  <!-- 2. Tus estilos de marca -->
-  <link rel="stylesheet" href="styles/marca.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Realizar Pedido | Panadería Santa Rosa</title>
+    <!-- 1. Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- 2. Tus estilos de marca -->
+    <link rel="stylesheet" href="styles/marca.css">
 </head>
+
 <body>
 
-  <!-- Barra de navegación -->
-  <nav class="navbar navbar-expand-md navbar-dark bg-cafe">
-    <div class="container">
-      <a class="navbar-brand fw-bold" href="index-bootstrap.html">Panadería Santa Rosa</a>
-      <div class="ms-auto">
-        <a href="index-bootstrap.html" class="nav-link text-white">← Volver al Inicio</a>
-      </div>
-    </div>
-  </nav>
-
-  <!-- Formulario de Pedido -->
-  <main class="container py-5">
-    <div class="row justify-content-center">
-      <div class="col-md-8">
-        <div class="card p-4 shadow-sm border-2" style="border-color: #E3DECF;">
-          <h1 class="h3 mb-3 text-center fw-bold" style="color: var(--cafe);">Formulario de Pedido</h1>
-          <p class="text-center text-muted mb-4">Completa tus datos para enviar tu pedido a domicilio o recojo en tienda.</p>
-          
-          <form id="formPedido" novalidate>
-            
-            <div class="mb-3">
-              <label for="nombre" class="form-label fw-bold">Nombre completo</label>
-              <input type="text" class="form-control" id="nombre" placeholder="Ej. Juan Pérez" required>
-              <div class="invalid-feedback">Por favor ingresa tu nombre.</div>
+    <!-- Barra de navegación -->
+    <nav class="navbar navbar-expand-md navbar-dark bg-cafe">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index-bootstrap.html">Panadería Santa Rosa</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPedido" aria-controls="menuPedido" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+            <div class="collapse navbar-collapse" id="menuPedido">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index-bootstrap.html">← Volver al Inicio</a>
+                    </li>
+                </ul>
             </div>
-
-            <div class="mb-3">
-              <label for="telefono" class="form-label fw-bold">Celular / Teléfono</label>
-              <input type="tel" class="form-control" id="telefono" placeholder="Ej. 900000000" required>
-            </div>
-
-            <div class="mb-3">
-              <label for="direccion" class="form-label fw-bold">Dirección de entrega</label>
-              <textarea class="form-control" id="direccion" rows="2" placeholder="Av. Los Rosales 123, dpto 402" required></textarea>
-            </div>
-
-            <div class="mb-3">
-              <label for="metodoPago" class="form-label fw-bold">Método de pago</label>
-              <select class="form-select" id="metodoPago" required>
-                <option value="" selected disabled>Elige una opción...</option>
-                <option value="yape">Yape / Plin</option>
-                <option value="tarjeta">Tarjeta de Crédito / Débito</option>
-                <option value="efectivo">Efectivo contra entrega</option>
-              </select>
-            </div>
-
-            <div class="mb-3 form-check">
-              <input type="checkbox" class="form-check-input" id="terminos" required>
-              <label class="form-check-label" for="terminos">Confirmo que los datos de mi pedido son correctos</label>
-            </div>
-
-            <div class="d-grid gap-2 mt-4">
-              <button type="submit" class="btn btn-marca btn-lg">Enviar Pedido</button>
-            </div>
-
-          </form>
         </div>
-      </div>
-    </div>
-  </main>
+    </nav>
 
-  <!-- Pie de página -->
-  <footer id="contacto" class="bg-cafe text-white py-4 mt-4">
-    <div class="container text-center">
-      <h2 class="h5">Visítanos</h2>
-      <p class="mb-0">Lunes a sábado de 6:00 a 21:00 · Domingos de 6:00 a 13:00</p>
-    </div>
-  </footer>
+    <!-- Formulario de Pedido -->
+    <main class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="card p-4 shadow-sm border-2" style="border-color: #E3DECF;">
+                    <h1 class="h3 mb-3 text-center fw-bold" style="color: var(--cafe);">Formulario de Pedido</h1>
+                    <p class="text-center text-muted mb-4">Completa tus datos para enviar tu pedido a domicilio o recojo en tienda.</p>
 
+                    <form id="formPedido" novalidate>
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label fw-bold">Nombre completo</label>
+                            <input type="text" class="form-control" id="nombre" placeholder="Ej. Juan Pérez" required>
+                            <div class="invalid-feedback">Por favor ingresa tu nombre completo.</div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="telefono" class="form-label fw-bold">Celular / Teléfono</label>
+                            <input type="tel" class="form-control" id="telefono" placeholder="Ej. 900000000" required>
+                            <div class="invalid-feedback">Por favor ingresa tu número de celular.</div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="direccion" class="form-label fw-bold">Dirección de entrega</label>
+                            <textarea class="form-control" id="direccion" rows="2" placeholder="Av. Los Rosales 123, dpto 402" required></textarea>
+                            <div class="invalid-feedback">Por favor ingresa una dirección de entrega.</div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="metodoPago" class="form-label fw-bold">Método de pago</label>
+                            <select class="form-select" id="metodoPago" required>
+                <option value="" selected disabled>Elige una opción...</option>
+                <option value="Yape / Plin">Yape / Plin</option>
+                <option value="Tarjeta de Crédito / Débito">Tarjeta de Crédito / Débito</option>
+                <option value="Efectivo contra entrega">Efectivo contra entrega</option>
+              </select>
+                            <div class="invalid-feedback">Selecciona un método de pago.</div>
+                        </div>
+
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="terminos" required>
+                            <label class="form-check-label" for="terminos">Confirmo que los datos de mi pedido son correctos</label>
+                            <div class="invalid-feedback">Debes confirmar antes de enviar.</div>
+                        </div>
+
+                        <div class="d-grid gap-2 mt-4">
+                            <button type="submit" class="btn btn-marca btn-lg">Enviar Pedido</button>
+                        </div>
+                    </form>
+
+                    <!-- Mensaje de confirmación en pantalla (oculto al inicio) -->
+                    <div id="confirmacionPedido" class="alert alert-success d-none mt-4 shadow-sm" role="status">
+                        <h2 class="h5 alert-heading">¡Pedido registrado en pantalla!</h2>
+                        <p id="detallePedido" class="mb-2"></p>
+                        <small class="text-muted">Nota: Vista previa de demostración (sin envío a servidor).</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pie de página -->
+    <footer id="contacto" class="bg-cafe text-white py-4 mt-4">
+        <div class="container text-center">
+            <h2 class="h5">Visítanos</h2>
+            <p class="mb-0">Lunes a sábado de 6:00 a 21:00 · Domingos de 6:00 a 13:00</p>
+        </div>
+    </footer>
+
+    <!-- JS de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous" defer></script>
+
+    <!-- Validación y vista previa en pantalla -->
+    <script>
+        const formPedido = document.getElementById('formPedido');
+        const cajaConfirmacion = document.getElementById('confirmacionPedido');
+        const detallePedido = document.getElementById('detallePedido');
+
+        formPedido.addEventListener('submit', (evento) => {
+            evento.preventDefault();
+
+            const nombre = document.getElementById('nombre').value.trim();
+            const telefono = document.getElementById('telefono').value.trim();
+            const direccion = document.getElementById('direccion').value.trim();
+            const metodoPago = document.getElementById('metodoPago').value;
+            const terminos = document.getElementById('terminos').checked;
+
+            formPedido.classList.add('was-validated');
+
+            if (!nombre || !telefono || !direccion || !metodoPago || !terminos) {
+                cajaConfirmacion.classList.add('d-none');
+                return;
+            }
+
+            detallePedido.textContent =
+                `Cliente: ${nombre} | Teléfono: ${telefono} | Dirección: ${direccion} | Pago: ${metodoPago}`;
+
+            cajaConfirmacion.classList.remove('d-none');
+            cajaConfirmacion.scrollIntoView({
+                behavior: 'smooth',
+                block: 'center'
+            });
+        });
+    </script>
 </body>
+
 </html>
